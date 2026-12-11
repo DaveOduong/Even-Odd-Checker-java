@@ -20,6 +20,13 @@ Enter an integer: 15
 - **Logic:** Uses the modulus operator (`%`) and ternary operator.
 - **Function:** `checkEvenOdd()` determines whether a number is even or odd.
 
+### Uses
+- **Error detection:** Parity bits in RAM/cables and RAID 5 catch bad or lost data.
+- **UI & graphics:** Zebra-striped rows and checkered grids.
+- **Load splitting:** Routing even/odd IDs or indices to servers or threads.
+- **Cryptography:** Skipping even numbers when finding large primes (like RSA).
+- **Civic grids:** Even/odd street numbers and license-plate rules.
+
 ### Run
 ```bash
 javac EvenOddChecker.java
